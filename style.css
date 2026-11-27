@@ -1,77 +1,67 @@
-/* display background color black on navbar scroll */
-.navbarScroll.navbarDark {
-    background-color: black;
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
 }
 
-/* hero background image */
+/* Prevent navbar from overlapping section titles */
+section {
+    scroll-margin-top: 70px;
+}
+
+/* Improve hero background positioning */
 .bgimage {
-    height:100vh;
-    background: url('images/image1.jpg');
-    background-size:cover;
-    position:relative;
-}
-/* text css above hero image*/
-.hero_title {
-    font-size: 4.5rem;
-}
-.hero_desc {
-    font-size: 2rem;
-}
-.hero-text {
-    text-align: center;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    color: white;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
-/* spacing on all sections */
-/* #about, #services, #portfolio, #contact {
-    margin-top: 4rem;
-    padding-top: 4rem;
-} */
-#contact {
-    padding-bottom: 4rem;
-}
-/* about section image css */
+/* Improve profile picture */
 .imageAboutPage {
+    border-radius: 10px;
+}
+
+/* Contact form */
+#contact .form-control {
+    border-radius: 8px;
+}
+
+#contact .btn {
     width: 100%;
 }
 
-/* services section css */
-.servicesText.card {
-    height: 280px;
-    cursor: pointer;
-  }
-.servicesIcon {
-    font-size: 36px;
-    text-align: center;
-    width: 100%;
-}
-.card-title {
-    text-align: center;
-}
-.card:hover .servicesIcon {
-    color: #008000;
-}
-.servicesText:hover {
-    border: 1px solid #008000;
+/* Social media icons */
+.social-icons a {
+    text-decoration: none;
+    margin: 0 10px;
 }
 
-/* social media icons styling */
-.social-icons {
-    font-size: 36px;
-    cursor: pointer;
+.social-icons i {
+    transition: color 0.2s ease;
 }
-.fa-facebook:hover,.fa-instagram:hover,.fa-twitter:hover,.fa-linkedin:hover, .fa-twitch:hover {
-    color: #008000;
-}
-.fab {
-    color: #000000;
-}
-/* footer styling */
+
+/* Footer */
 #footer {
-    background-color: #808080;
-    text-align: center;
+    padding: 15px 0;
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 768px) {
+    .hero_title {
+        font-size: 2.5rem;
+    }
+
+    .hero_desc {
+        font-size: 1.2rem;
+    }
+
+    .imageAboutPage {
+        margin-bottom: 20px;
+    }
+
+    #contact form {
+        margin-top: 25px;
+    }
+
+    .social-icons {
+        font-size: 28px;
+    }
 }
