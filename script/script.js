@@ -38,7 +38,15 @@ form.addEventListener("submit", async function (event) {
 
         } else {
 
-            throw new Error("Submission failed");
+            const result = await response.json();
+
+            console.error("HTTP status:", response.status);
+            console.error("Formspree response:", result);
+
+            throw new Error(
+                result.errors?.map(error => error.message).join(", ")
+                || "Submission failed"
+            );
 
         }
 
